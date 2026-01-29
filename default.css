@@ -1,0 +1,19 @@
+
+/* Set up colour palette and fonts using variables */
+
+:root {
+  --primary: rgb(129, 194, 255);
+  --secondary: /*#1fab07ff;*/ #9fdfe4;
+  --tertiary: #035693ff;
+  --page: rgb(255, 255, 255);
+  --onprimary: #1f1605ff;
+  --onsecondary: #000000;
+  --ontertiary: #ffffff;
+  --onpage: #b27c02ff;
+  --detail: rgb(0, 17, 255);
+  --detail2: rgb(10, 26, 255);
+
+  --body-font: bolder 1rem "Truculenta", sans-serif;
+  --header-font: bolder 2.5rem "Truculenta", sans-serif;
+  --title-font: bolder 2rem "Truculenta", sans-serif;
+}
